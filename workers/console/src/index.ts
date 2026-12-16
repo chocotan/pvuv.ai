@@ -142,7 +142,7 @@ const DEFAULT_HOME = {
   site_name: 'Web analytics',
   site_description: 'This site runs a self-hosted analytics instance.',
   primary_domain: '',
-  logo_light: '', // light-colored logo → shown on DARK backgrounds (console/dark theme)
+  logo_light: '', // light-colored logo → shown on DARK backgrounds
   logo_dark: '',  // dark-colored logo → shown on LIGHT backgrounds
   favicon: '',    // favicon url or path
 };
